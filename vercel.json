@@ -7,8 +7,17 @@
     "backend": {
       "framework": "fastapi",
       "root": "backend",
-      "entrypoint": "server.py",
-      "routePrefix": "/api"
+      "entrypoint": "server.py"
     }
-  }
+  },
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": { "service": "backend" }
+    },
+    {
+      "source": "/(.*)",
+      "destination": { "service": "frontend" }
+    }
+  ]
 }
