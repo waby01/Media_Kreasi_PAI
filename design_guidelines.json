@@ -1,0 +1,203 @@
+{
+  "theme": {
+    "default": "light",
+    "toggleable": true,
+    "strategy": "class-based with next-themes, smooth transitions on background and borders"
+  },
+  "typography": {
+    "fonts": {
+      "heading": "'Plus Jakarta Sans Variable', 'Plus Jakarta Sans', sans-serif",
+      "body": "'DM Sans Variable', 'DM Sans', sans-serif",
+      "arabic": "'Amiri', 'Traditional Arabic', serif"
+    },
+    "font_imports": [
+      "@import \"@fontsource-variable/plus-jakarta-sans\";",
+      "@import \"@fontsource-variable/dm-sans\";"
+    ],
+    "scale_px": {
+      "display": 56,
+      "h1": 44,
+      "h2": 32,
+      "h3": 24,
+      "h4": 20,
+      "body": 16,
+      "caption": 14,
+      "arabic_display": 36,
+      "arabic_card": 30,
+      "arabic_inline": 22
+    },
+    "rules": {
+      "headlines": "font-bold tracking-tight text-slate-900 dark:text-slate-100",
+      "overlines": "text-xs font-semibold uppercase tracking-[0.18em] text-emerald-600 dark:text-emerald-400",
+      "body": "text-base leading-relaxed text-slate-600 dark:text-slate-300",
+      "arabic_quran": "font-arabic text-right leading-[2.2] tracking-normal text-slate-900 dark:text-emerald-300 font-normal dir-rtl select-text"
+    }
+  },
+  "colors": {
+    "accent": "#10B981",
+    "on_accent": "#FFFFFF",
+    "secondary_accent": "#6366F1",
+    "on_secondary_accent": "#FFFFFF",
+    "warning_accent": "#F59E0B",
+    "on_warning_accent": "#1E293B",
+    "surfaces": [
+      {
+        "name": "page_light",
+        "kind": "solid",
+        "bg": "#F8FAFC",
+        "on_bg": "#0F172A",
+        "on_bg_muted": "#64748B",
+        "border": "#E2E8F0",
+        "roles": {
+          "link": "#059669",
+          "error": "#DC2626",
+          "success": "#10B981",
+          "warning": "#D97706"
+        }
+      },
+      {
+        "name": "page_dark",
+        "kind": "solid",
+        "bg": "#0B1120",
+        "on_bg": "#F1F5F9",
+        "on_bg_muted": "#94A3B8",
+        "border": "#1E293B",
+        "roles": {
+          "link": "#34D399",
+          "error": "#F87171",
+          "success": "#34D399",
+          "warning": "#FBBF24"
+        }
+      },
+      {
+        "name": "card_bento_light",
+        "kind": "solid",
+        "bg": "#FFFFFF",
+        "on_bg": "#0F172A",
+        "on_bg_muted": "#64748B",
+        "border": "#E2E8F0",
+        "shadow": "0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px -1px rgba(0, 0, 0, 0.05)"
+      },
+      {
+        "name": "card_bento_dark",
+        "kind": "solid",
+        "bg": "#111827",
+        "on_bg": "#F9FAFB",
+        "on_bg_muted": "#9CA3AF",
+        "border": "#1F2937",
+        "shadow": "0 4px 6px -1px rgba(0, 0, 0, 0.3)"
+      },
+      {
+        "name": "glass_header_light",
+        "kind": "glass",
+        "contrast_against": "#F8FAFC",
+        "guarantee": "backdrop-blur-xl bg-white/80 border-b border-slate-200/80 shadow-sm",
+        "on_bg": "#0F172A",
+        "on_bg_muted": "#64748B"
+      },
+      {
+        "name": "glass_header_dark",
+        "kind": "glass",
+        "contrast_against": "#0B1120",
+        "guarantee": "backdrop-blur-xl bg-slate-900/80 border-b border-slate-800/80 shadow-sm",
+        "on_bg": "#F8FAFC",
+        "on_bg_muted": "#94A3B8"
+      },
+      {
+        "name": "quran_verse_elevated_light",
+        "kind": "solid",
+        "bg": "#F0FDF4",
+        "on_bg": "#064E3B",
+        "on_bg_muted": "#047857",
+        "border": "#A7F3D0"
+      },
+      {
+        "name": "quran_verse_elevated_dark",
+        "kind": "solid",
+        "bg": "#064E3B",
+        "on_bg": "#ECFDF5",
+        "on_bg_muted": "#A7F3D0",
+        "border": "#059669"
+      },
+      {
+        "name": "tcg_card_surface",
+        "kind": "solid",
+        "bg": "#FFFFFF",
+        "on_bg": "#0F172A",
+        "on_bg_muted": "#64748B",
+        "border": "#CBD5E1"
+      },
+      {
+        "name": "teacher_modal_surface",
+        "kind": "solid",
+        "bg": "#FFFFFF",
+        "on_bg": "#0F172A",
+        "on_bg_muted": "#64748B",
+        "border": "#E2E8F0"
+      }
+    ]
+  },
+  "entry_surfaces": {
+    "/": "Bento Grid Dashboard with floating crystal glass header, quick live stats strip (Total Materi, Total Sesi, Rata-rata Skor), and asymmetric interactive module launchers with hover lift and micro-tags",
+    "/roda-ayat": "Full-bleed interactive SVG prize-wheel game cockpit with smooth deceleration physics, STOP indicator needle, randomized 4-card Arabic guesser with 'Lihat Arti' hint toggle, and verse-ordering drag challenge tab",
+    "/arena-malaikat": "TCG-style flashcard duel arena with 10 angels and duty matching, dynamic combo streaks, animated card flip effects, and turn-based 3-student classroom battle mode with live scoreboard",
+    "/mode-guru": "PIN-gated teacher management suite with secure 1234 keypad authentication, full CRUD tables for verse bank and angel deck, searchable student rekap nilai with inline edits, and one-click .xlsx export"
+  },
+  "layout_and_bento_grids": {
+    "dashboard_grid": {
+      "base": "grid grid-cols-1 md:grid-cols-12 gap-6 p-6 md:p-8 max-w-7xl mx-auto",
+      "stats_row": "col-span-full grid grid-cols-1 sm:grid-cols-3 gap-4",
+      "hero_module_roda": "col-span-full md:col-span-7 rounded-3xl p-8 border border-slate-200/80 dark:border-slate-800 bg-gradient-to-br from-emerald-500/5 via-white to-emerald-500/10 dark:from-emerald-950/20 dark:via-slate-900 dark:to-slate-900 flex flex-col justify-between shadow-sm relative overflow-hidden",
+      "hero_module_malaikat": "col-span-full md:col-span-5 rounded-3xl p-8 border border-slate-200/80 dark:border-slate-800 bg-gradient-to-br from-indigo-500/5 via-white to-indigo-500/10 dark:from-indigo-950/20 dark:via-slate-900 dark:to-slate-900 flex flex-col justify-between shadow-sm relative overflow-hidden",
+      "secondary_card_ordering": "col-span-full md:col-span-6 rounded-2xl p-6 border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm",
+      "secondary_card_classroom": "col-span-full md:col-span-6 rounded-2xl p-6 border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm"
+    },
+    "game_roda_layout": {
+      "container": "max-w-6xl mx-auto p-4 sm:p-6 lg:p-8 space-y-8",
+      "cockpit": "grid grid-cols-1 lg:grid-cols-12 gap-8 items-center",
+      "wheel_col": "lg:col-span-6 flex flex-col items-center justify-center relative",
+      "answers_col": "lg:col-span-6 space-y-4"
+    },
+    "tcg_arena_layout": {
+      "container": "max-w-6xl mx-auto p-4 sm:p-6 lg:p-8 space-y-8",
+      "grid_pairs": "grid grid-cols-2 sm:grid-cols-4 md:grid-cols-5 gap-4",
+      "scoreboard": "sticky top-20 z-30 p-4 rounded-2xl backdrop-blur-lg bg-white/80 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800 shadow-md flex items-center justify-between"
+    }
+  },
+  "motion_and_interactions": {
+    "wheel_spin": "Custom CSS / requestAnimationFrame deceleration curve (cubic-bezier(0.15, 0.9, 0.2, 1)) spinning 5-10 rotations before landing cleanly on target verse segment.",
+    "card_hover": "transition-all duration-200 ease-out hover:-translate-y-1.5 hover:shadow-lg active:scale-95",
+    "confetti": "Trigger canvas-confetti on perfect streak or round completion (8 verses solved or 10 angels matched)",
+    "sound_effects": "Synthesized Web Audio API bleeps (no external MP3 asset dependency): crisp correct ding (sine wave 880Hz -> 1320Hz), wrong buzz (sawtooth 180Hz), spin click ticking (1200Hz short tick), and celebratory fanfare with global Mute/Unmute toggle stored in localStorage."
+  },
+  "accessibility": {
+    "aria_labels": "All interactive elements, buttons, wheel spin trigger, and modal controls have explicit aria-label and role attributes.",
+    "contrast_guarantee": "Text contrast passes APCA and WCAG AA >= 4.5:1 on all surfaces. Arabic texts feature extra line-height and font size (minimum 30px on cards) for MI students.",
+    "keyboard_nav": "Full keyboard navigation support with visible focus ring (ring-2 ring-emerald-500 ring-offset-2)."
+  },
+  "component_structure": {
+    "header": "/app/frontend/src/components/Navbar.tsx (Logo 'KREASI PAI' with Emerald badge, Light/Dark toggle, Audio toggle, Mode Guru button, Navigation links)",
+    "bento_dashboard": "/app/frontend/src/pages/Home.tsx (Live backend stats, Bento launcher modules, Recent activity tracker)",
+    "roda_game": "/app/frontend/src/pages/RodaAyat.tsx (SVG 8-segment prize wheel for Surah Al-Insyirah, 4-choice randomized guess cards, 'Lihat Arti' modal/popover, Verse drag-and-drop sequencing tab)",
+    "arena_malaikat": "/app/frontend/src/pages/ArenaMalaikat.tsx (10 Angels & Duties TCG matching grid, Combo multiplier, 3-Student Classroom Mode with turn-by-turn scoreboard and winner celebration)",
+    "mode_guru": "/app/frontend/src/pages/ModeGuru.tsx (PIN 1234 Dialog gate, Tabbed CRUD tables for Verse Bank & Angel Cards, Rekap Nilai with search/filter/inline edit/delete, Excel export via backend /api/scores/export or frontend sheetjs)",
+    "sound_context": "/app/frontend/src/lib/sound.ts (Web Audio synthesizer helper with playCorrect, playWrong, playSpinTick, playWin, playClick, and mute state)",
+    "arabic_card": "/app/frontend/src/components/ArabicCard.tsx (High-contrast Amiri text rendering with clear harakat, audio recitation synthesis, translation toggle)"
+  },
+  "instructions_to_main_agent": {
+    "routing": "Use React Router in frontend/src/App.tsx with routes '/', '/roda-ayat', '/arena-malaikat', '/mode-guru'.",
+    "backend_endpoints": [
+      "GET /api/stats (total_materi, total_sesi, rata_rata_skor)",
+      "GET /api/verses (list of verses for Surah Al-Insyirah 1-8)",
+      "POST /api/verses, PUT /api/verses/{id}, DELETE /api/verses/{id}",
+      "GET /api/angels (list of 10 angels and duties)",
+      "POST /api/angels, PUT /api/angels/{id}, DELETE /api/angels/{id}",
+      "GET /api/scores (rekap nilai student submissions with filtering and pagination)",
+      "POST /api/scores (submit game score result)",
+      "PUT /api/scores/{id}, DELETE /api/scores/{id}",
+      "GET /api/scores/export (download .xlsx workbook generated via openpyxl)"
+    ],
+    "audio_synthesis": "Implement pure Web Audio API oscillator synthesis in frontend/src/lib/sound.ts so sound effects work reliably offline and with zero asset loading failures.",
+    "data_testids": "Ensure all buttons, inputs, modal triggers, wheel spin button, and game cards carry data-testid attributes (e.g. data-testid='spin-wheel-btn', data-testid='pin-input', data-testid='export-excel-btn')."
+  }
+}
