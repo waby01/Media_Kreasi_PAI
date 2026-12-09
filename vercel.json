@@ -1,23 +1,14 @@
 {
-  "services": {
-    "frontend": {
-      "framework": "vite",
-      "root": "frontend"
-    },
-    "backend": {
-      "framework": "fastapi",
-      "root": "backend",
-      "entrypoint": "server.py"
-    }
-  },
+  "buildCommand": "cd frontend && npm install --legacy-peer-deps && npm run build",
+  "outputDirectory": "frontend/dist",
   "rewrites": [
     {
       "source": "/api/(.*)",
-      "destination": { "service": "backend" }
+      "destination": "/api/index.py"
     },
     {
-      "source": "/(.*)",
-      "destination": { "service": "frontend" }
+      "source": "/((?!api/).*)",
+      "destination": "/index.html"
     }
   ]
 }
