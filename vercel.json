@@ -2,8 +2,7 @@
   "services": {
     "frontend": {
       "framework": "vite",
-      "root": "frontend",
-      "routePrefix": "/"
+      "root": "frontend"
     },
     "backend": {
       "framework": "fastapi",
